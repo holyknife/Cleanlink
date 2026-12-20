@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">CleanLink</string>
+    <string name="paste_link_hint">Paste a link…</string>
+    <string name="paste">Paste</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="link_cleaned">Link cleaned</string>
+    <string name="no_link_found">No link found</string>
+    <string name="could_not_expand_short_link">Couldn\'t expand short link</string>
+    <string name="expanding_short_link">Expanding short link…</string>
+    <string name="process_text_clean_link">Clean link</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="auto_clean_on_open">Auto clean on open</string>
+    <string name="auto_clean_on_open_subtitle">Clean and copy the clipboard link on launch when a link is present</string>
+    <string name="menu_content_description">Settings</string>
+</resources>
